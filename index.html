@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>GNDC | Grace Nepali Diaspora Community · Auburn, Sydney</title>
+    <meta name="description"
+        content="Grace Nepali Diaspora Community (GNDC) – a community centre in Auburn, Sydney connecting Nepali people from churches across Sydney and beyond. Home of GNDC FC and the GNDC Futsal Tournament.">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="progress"></div>
+    <header>
+        <div class="wrap">
+            <nav>
+                <a class="logo" href="index.html"><img class="mark-img" src="images/gndc-logo.jpg"
+                        alt="Grace Nepali Diaspora Community logo" width="44" height="40"><span>GNDC<small>Grace Nepali
+                            Diaspora Community</small></span></a>
+                <div style="display:flex;gap:8px;align-items:center">
+                    <div class="links" id="links"><a href="index.html" aria-current="page">Home</a><a
+                            href="index.html#churches">Churches</a><a href="futsal.html">Futsal</a><a
+                            href="club.html">GNDC FC</a><a href="index.html#contact">Contact</a></div>
+                    <button class="icon" id="themeBtn" type="button" aria-label="Toggle dark mode">🌙</button>
+                    <button class="icon" id="menuBtn" type="button" aria-label="Open menu"
+                        aria-expanded="false">☰</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero" id="home"><svg class="mountains" viewBox="0 0 1200 160" preserveAspectRatio="none"
+                aria-hidden="true">
+                <path fill="currentColor"
+                    d="M0 160 L140 60 L230 120 L380 20 L520 110 L640 50 L760 120 L900 30 L1040 110 L1200 55 L1200 160 Z" />
+            </svg>
+            <div class="wrap">
+                <span class="pill">🙏 नमस्ते · Welcome</span>
+                <h1>Serving the <span class="grad">Nepali Diaspora Community</span> in Sydney</h1>
+                <p class="lead">Grace Nepali Diaspora Community (GNDC) is a community centre in Auburn, Sydney —
+                    connecting Nepali people from churches across Sydney and beyond. Believers or non-believers,
+                    everyone is welcome.</p>
+                <div class="btns"><a class="btn primary" href="https://www.facebook.com/gracefc2021/" target="_blank"
+                        rel="noopener">👍 Follow us on Facebook</a><a class="btn ghost" href="futsal.html">⚽ Futsal
+                        Tournaments</a><a class="btn ghost" href="club.html">🏆 GNDC FC</a></div>
+                <div class="chips"><span>📍 Auburn, Sydney NSW</span><span>⛪ Connecting Nepali churches</span><span>🤝
+                        Everyone welcome</span></div>
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="wrap">
+                <div class="eyebrow reveal">About us</div>
+                <h2 class="title reveal">A home away from home</h2>
+                <p class="sub reveal">GNDC exists to serve the Nepali diaspora community in every aspect of community
+                    services. We bring together Nepali people from many churches across Sydney and beyond, and we bring
+                    the community together through sport, fellowship and community activities.</p>
+                <div class="stats">
+                    <div class="stat reveal"><b data-count="15" data-suffix="+">0</b><span>Churches connected</span>
+                    </div>
+                    <div class="stat reveal"><b data-count="6">0</b><span>Futsal tournaments hosted</span></div>
+                    <div class="stat reveal"><b data-count="5" data-suffix="">0</b><span>Years in ANFA Minor League
+                            (approx.)</span></div>
+                    <div class="stat reveal"><b>∞</b><span>Everyone welcome</span></div>
+                </div>
+                <div class="welcome reveal"><span class="big">🤝</span>
+                    <div>
+                        <h3>Believers or non-believers, all are welcome</h3>
+                        <p>Whatever your background or beliefs, you have a place in our community. Come and join us.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="vision" class="alt">
+            <div class="wrap">
+                <div class="eyebrow reveal">Vision &amp; Mission</div>
+                <h2 class="title reveal">What guides us</h2>
+                <p class="sub reveal">Our purpose, in our own words.</p>
+                <div class="grid2 vm">
+                    <div class="card reveal" style="--c:var(--red)">
+                        <div class="ico">🌄</div>
+                        <h3>Our Vision</h3>
+                        <blockquote>“Serve Nepali Diaspora Community in every aspect of Community Services.”
+                        </blockquote>
+                    </div>
+                    <div class="card reveal" style="--c:var(--blue)">
+                        <div class="ico">🎯</div>
+                        <h3>Our Mission</h3>
+                        <blockquote>“Work as a common platform for Nepali Diaspora Community and beyond, uplift
+                            spiritual bonding through community activities.”</blockquote>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="churches">
+            <div class="wrap">
+                <div class="eyebrow reveal">Our Network</div>
+                <h2 class="title reveal">Connecting Nepali churches</h2>
+                <p class="sub reveal">GNDC brings together people from Nepali churches across Sydney and beyond — and
+                    many more. Search or filter the list below.</p>
+                <div class="tools"><input class="search" id="churchSearch" type="search"
+                        placeholder="Search by church or suburb…" aria-label="Search churches">
+                    <button class="chip on" type="button" data-reg="all">All</button><button class="chip" type="button"
+                        data-reg="sydney">Greater Sydney</button><button class="chip" type="button"
+                        data-reg="regional">Regional NSW / ACT</button><button class="chip" type="button"
+                        data-reg="interstate">Interstate</button>
+                </div>
+                <p id="churchCount" class="note" style="margin:0 0 14px" aria-live="polite"></p>
+                <div class="grid3">
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo"
+                            src="images/churches/sydney-nepali.jpg" alt="Sydney Nepali Church logo" width="64"
+                            height="64" loading="lazy">
+                        <div>
+                            <h4>Sydney Nepali Church</h4>
+                            <div class="loc">📍 16 Harrow Rd, Auburn NSW 2144</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=16+Harrow+Rd%2C+Auburn+NSW+2144"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo"
+                            src="images/churches/gospel.jpg" alt="Gospel Nepali Church logo" width="64" height="64"
+                            loading="lazy">
+                        <div>
+                            <h4>Gospel Nepali Church</h4>
+                            <div class="loc">📍 29 Queen St, Auburn NSW 2144</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=29+Queen+St%2C+Auburn+NSW+2144"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo"
+                            src="images/churches/hosanna.jpg" alt="Hosanna Nepali Church logo" width="64" height="64"
+                            loading="lazy">
+                        <div>
+                            <h4>Hosanna Nepali Church</h4>
+                            <div class="loc">📍 166–170 South Parade, Auburn NSW 2144</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=166-170+South+Parade%2C+Auburn+NSW+2144"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo"
+                            src="images/churches/trinity.jpg" alt="Trinity Nepali Church, Mortdale logo" width="64"
+                            height="64" loading="lazy">
+                        <div>
+                            <h4>Trinity Nepali Church, Mortdale</h4>
+                            <div class="loc">📍 18 Morts Rd, Mortdale NSW 2223</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=18+Morts+Rd%2C+Mortdale+NSW+2223"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo"
+                            src="images/churches/trinity.jpg" alt="Trinity Nepali Church, Minto logo" width="64"
+                            height="64" loading="lazy">
+                        <div>
+                            <h4>Trinity Nepali Church, Minto</h4>
+                            <div class="loc">📍 9 Guernsey Ave, Minto NSW 2566</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=9+Guernsey+Ave%2C+Minto+NSW+2566"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo" src="images/churches/uncc.jpg"
+                            alt="United Nepalese Community Church (UNCC) logo" width="64" height="64" loading="lazy">
+                        <div>
+                            <h4>United Nepalese Community Church (UNCC)</h4>
+                            <div class="loc">📍 156 Northumberland St, Liverpool NSW 2170</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=156+Northumberland+St%2C+Liverpool+NSW+2170"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo"
+                            src="images/churches/grace-nepali.jpg" alt="Grace Nepali Church logo" width="64" height="64"
+                            loading="lazy">
+                        <div>
+                            <h4>Grace Nepali Church</h4>
+                            <div class="loc">📍 238 Targo Rd, Toongabbie NSW 2146</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=238+Targo+Rd%2C+Toongabbie+NSW+2146"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><span class="cross">⛪</span>
+                        <div>
+                            <h4>Sydney Nepalese Fellowship</h4>
+                            <div class="loc">📍 62 The Boulevarde, Strathfield NSW 2135</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=62+The+Boulevarde%2C+Strathfield+NSW+2135"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><span class="cross">⛪</span>
+                        <div>
+                            <h4>St George’s Hurstville Nepali Church</h4>
+                            <div class="loc">📍 2 The Avenue, Hurstville NSW 2220</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=2+The+Avenue%2C+Hurstville+NSW+2220"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><span class="cross">⛪</span>
+                        <div>
+                            <h4>Arise &amp; Shine Nepali Church</h4>
+                            <div class="loc">📍 5 Bay St, Rockdale NSW 2216</div><span class="reg">Greater Sydney</span>
+                            <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=5+Bay+St%2C+Rockdale+NSW+2216"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="sydney"><img class="clogo"
+                            src="images/churches/his-glory.jpg" alt="His Glory Nepali Church logo" width="64"
+                            height="64" loading="lazy">
+                        <div>
+                            <h4>His Glory Nepali Church</h4>
+                            <div class="loc">📍 28 Memorial Ave, Merrylands NSW 2160</div><span class="reg">Greater
+                                Sydney</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=28+Memorial+Ave%2C+Merrylands+NSW+2160"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="regional"><span class="cross">⛪</span>
+                        <div>
+                            <h4>Canberra Nepali Church</h4>
+                            <div class="loc">📍 34 Groom St, Hughes ACT 2605</div><span class="reg">Regional NSW /
+                                ACT</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=34+Groom+St%2C+Hughes+ACT+2605"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="regional"><img class="clogo"
+                            src="images/churches/newcastle.jpg" alt="Newcastle Nepali Church logo" width="64"
+                            height="64" loading="lazy">
+                        <div>
+                            <h4>Newcastle Nepali Church</h4>
+                            <div class="loc">📍 58 Cowper St, Wallsend NSW 2287</div><span class="reg">Regional NSW /
+                                ACT</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=58+Cowper+St%2C+Wallsend+NSW+2287"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="regional"><span class="cross">⛪</span>
+                        <div>
+                            <h4>Evangelical Koinonia Dubbo</h4>
+                            <div class="loc">📍 57 Peel Pl, Dubbo NSW 2830</div><span class="reg">Regional NSW /
+                                ACT</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=57+Peel+Pl%2C+Dubbo+NSW+2830"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                    <div class="card church reveal" data-reg="interstate"><img class="clogo"
+                            src="images/churches/brisbane-mahimit.jpg" alt="Brisbane Mahimit Mandali logo" width="64"
+                            height="64" loading="lazy">
+                        <div>
+                            <h4>Brisbane Mahimit Mandali</h4>
+                            <div class="loc">📍 556 Ipswich Rd, Annerley QLD 4103</div><span
+                                class="reg">Interstate</span> <a class="reg" style="text-decoration:none"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=556+Ipswich+Rd%2C+Annerley+QLD+4103"
+                                target="_blank" rel="noopener">🗺️ Map</a>
+                        </div>
+                    </div>
+                </div>
+                <p class="note">Names and addresses as listed in the <a
+                        href="https://ncsaustralia.org.au/church-directory/" target="_blank" rel="noopener">Nepali
+                        Christian Society of Australia church directory</a>. …and many more. Is your church missing? <a
+                        href="mailto:Gracenepalidc@gmail.com?subject=Add%20our%20church%20to%20the%20GNDC%20website">Let
+                        us know</a>.</p>
+            </div>
+        </section>
+
+        <section class="alt">
+            <div class="wrap">
+                <div class="eyebrow reveal">Sport &amp; Community</div>
+                <h2 class="title reveal">Bringing people together through football</h2>
+                <p class="sub reveal">Sport is one of the ways we build community.</p>
+                <div class="grid2">
+                    <a class="card reveal" href="futsal.html" style="text-decoration:none;color:inherit">
+                        <div class="ico" style="--c:var(--green)">⚽</div>
+                        <h3 style="margin:0 0 6px">GNDC Futsal Tournament</h3>
+                        <p style="margin:0;color:var(--muted)">5 futsal tournaments and 1 women’s futsal tournament
+                            hosted, organised by GNDC FC.</p>
+                        <p style="margin:12px 0 0;font-weight:700;color:var(--red)">View tournaments →</p>
+                    </a>
+                    <a class="card reveal" href="club.html" style="text-decoration:none;color:inherit">
+                        <div class="ico" style="--c:var(--blue)">🏆</div>
+                        <h3 style="margin:0 0 6px">GNDC FC</h3>
+                        <p style="margin:0;color:var(--muted)">Our football club, part of the ANFA Australia Minor
+                            League for nearly 5 years.</p>
+                        <p style="margin:12px 0 0;font-weight:700;color:var(--red)">Meet the team →</p>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <div class="wrap">
+                <div class="eyebrow reveal">Contact</div>
+                <h2 class="title reveal">Connect with us</h2>
+                <p class="sub reveal">We'd love to hear from you.</p>
+                <div class="grid2">
+                    <div class="card reveal">
+                        <div class="row"><span style="font-size:22px">✉️</span>
+                            <div><b>Email</b><a href="mailto:Gracenepalidc@gmail.com">Gracenepalidc@gmail.com</a></div>
+                            <button class="copy" type="button" data-copy="Gracenepalidc@gmail.com">Copy</button>
+                        </div>
+                        <div class="row"><span style="font-size:22px">📍</span>
+                            <div><b>Location</b><span class="v">Auburn, Sydney, NSW, Australia</span></div>
+                        </div>
+                        <div class="row"><span style="font-size:22px">👍</span>
+                            <div><b>Facebook</b><a href="https://www.facebook.com/gracefc2021/" target="_blank"
+                                    rel="noopener">facebook.com/gracefc2021</a></div>
+                        </div>
+                    </div>
+                    <iframe class="map reveal" title="Map of Auburn, Sydney" loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                        src="https://www.google.com/maps?q=Auburn+NSW+2144+Australia&amp;output=embed"></iframe>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="wrap">
+                <div class="join reveal">
+                    <h2>Be part of our community 🇳🇵</h2>
+                    <p>Believers or non-believers, everyone is welcome. Follow us on Facebook for news, tournaments and
+                        community activities.</p>
+                    <div class="btns"><a class="btn primary" href="https://www.facebook.com/gracefc2021/"
+                            target="_blank" rel="noopener">Follow on Facebook</a><a class="btn ghost"
+                            href="mailto:Gracenepalidc@gmail.com">Email us</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="wrap foot">
+            <div>© <span class="yr"></span> Grace Nepali Diaspora Community (GNDC) · Auburn, Sydney NSW</div>
+            <div><a href="index.html">Home</a><a href="futsal.html">Futsal</a><a href="club.html">GNDC FC</a><a
+                    href="https://www.facebook.com/gracefc2021/" target="_blank" rel="noopener">Facebook</a><a
+                    href="mailto:Gracenepalidc@gmail.com">Email</a></div>
+        </div>
+    </footer>
+    <button class="icon" id="toTop" type="button" aria-label="Back to top">↑</button>
+    <div id="toast" role="status" aria-live="polite"></div>
+    <div id="lightbox" role="dialog" aria-label="Photo viewer"><button class="icon" type="button"
+            aria-label="Close">✕</button>
+        <div><img alt="">
+            <p></p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
